@@ -27,11 +27,17 @@ corpus backs a public bot (Phase 1). A sentence that cannot be verified is delet
 | [`ressacas-rio-de-janeiro-1948-2008.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/ressacas-rio-de-janeiro-1948-2008.md) | <https://doi.org/10.11137/1982-3908_2021_44_41726> (Lima, Lins-de-Barros & Cirano 2021, Anuário IGEO-UFRJ) | CC-BY-4.0 | not yet human-verified |
 | [`temperatura-do-mar-e-corrente-do-brasil.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/temperatura-do-mar-e-corrente-do-brasil.md) | <https://doi.org/10.26848/rbgf.v13.6.p2531-2552> (Oliveira et al. 2020, Rev. Bras. Geogr. Física) | CC-BY-4.0 | not yet human-verified |
 | [`safety/correntes-de-retorno-rio-de-janeiro.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/safety/correntes-de-retorno-rio-de-janeiro.md) | <https://doi.org/10.1590/S1982-45132010000100009> (Bulhões 2010, Sociedade & Natureza) | CC-BY-4.0 | not yet human-verified |
+| [`acidificacao-oceanica.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/acidificacao-oceanica.md) | <https://oceanservice.noaa.gov/facts/acidification.html> (NOAA) | MIT | not yet human-verified |
+| [`branqueamento-de-corais.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/branqueamento-de-corais.md) | <https://oceanservice.noaa.gov/facts/coral_bleach.html> (NOAA) | MIT | not yet human-verified |
+| [`hipoxia-costeira.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/hipoxia-costeira.md) | <https://oceanservice.noaa.gov/facts/deadzone.html> (NOAA) | MIT | not yet human-verified |
+| [`ondas-de-calor-marinhas.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/ondas-de-calor-marinhas.md) | <https://www.ncei.noaa.gov/news/data-behind-our-warming-oceans> (NOAA) | MIT | not yet human-verified |
+| [`ressurgencia-costeira.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/ressurgencia-costeira.md) | <https://oceanservice.noaa.gov/facts/upwelling.html> (NOAA) | MIT | not yet human-verified |
+| [`origem-dos-sais-marinhos.md`](https://github.com/marola-dev/marola-corpus/blob/main/knowledge/origem-dos-sais-marinhos.md) | <https://oceanservice.noaa.gov/facts/whysalty.html> (NOAA) | MIT | not yet human-verified |
 
 Each document's licence and copyright holders are in
 [`REUSE.toml`](https://github.com/marola-dev/marola-corpus/blob/main/REUSE.toml). A source is
 summarised only when its licence allows redistribution and adaptation (CC BY 4.0, CC0, MIT, or an
-official act); a source under NC, ND, SA or all-rights-reserved terms may be cited, never
+official act, or public-domain government material); a source under NC, ND, SA or all-rights-reserved terms may be cited, never
 summarised.
 
 The format and how the app chunks a document are in [Design](1-design.md).
